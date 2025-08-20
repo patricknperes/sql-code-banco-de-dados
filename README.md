@@ -25,16 +25,12 @@ Sua aplicação é essencial para instituições de ensino, promovendo suporte e
 
 ## 👥 Equipe Desenvolvedora
 
-Estamos orgulhosos de apresentar a equipe que tornou este projeto possível:
-
 - **Carlos Gabriel de Oliveira Frazão** - 22.1.8100
 - **Daniel Rodrigues Martins** - 19.1.8147
 - **Vitor Angelo dos Santos** - 23.1.8113
 - **Luan Ferreira Machado** - 22.1.8020
 - **Kelly Barbosa Botelho** - 22.1.8053
 - **Patrick Peres Nicolini** - 22.1.8103
-
-Trabalhamos em conjunto para entregar um sistema robusto e bem modelado. 📚✨
 
 ---
 
@@ -54,7 +50,7 @@ O sistema foi projetado para ser escalável e fácil de manter, utilizando const
 
 ### Modelo Conceitual
 
-Aqui está uma visão simplificada do modelo conceitual (extraído do arquivo `Modelo_Conceitual.pdf`):
+Aqui está uma visão simplificada do modelo conceitual:
 
 ![Modelo Conceitual](./assets/modeloConceitual.png)
 
